@@ -7,7 +7,6 @@ Public Module Leap
             Return True
          End If
       End If
-
       Return False
    End Function
 End Module
